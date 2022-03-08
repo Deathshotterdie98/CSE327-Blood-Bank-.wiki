@@ -73,6 +73,7 @@ Overall Description
 
 2.1.1  As an outside/inside user
 User Story- Anyone who wants to visit the Blood Bank Management web page or get information
+
 As a User:
 I want to see the information and also might want to login to the admin panel. But if I only want to see the Hospital’s information or about the Blood Bank or their contact no, I can see that in this home page.
 Confirmation/Acceptance criteria:

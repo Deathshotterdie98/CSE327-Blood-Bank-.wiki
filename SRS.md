@@ -1,39 +1,3 @@
-Content
-1.	Introduction
-1.1	Purpose
-1.2	Intended Audience
-1.3	Intended Use
-1.4	Product Scope
-1.5	Risk Definitions
-2.	Overall Description
-2.1	User Story
-2.1.1	As an outside/inside user
-2.1.2	As a Donor User
-2.1.3	As a Blood Receiver / Patient
-2.1.4	Searching for Blood in nearby Location
-2.2	User Classes and Characteristics
-2.3	User Needs
-2.4	Operating Environment
-2.5	Constraints
-2.6	Assumptions
-3.	Requirements
-3.1	Functional Requirements
-3.1.1	Sign Up
-3.1.2	Login
-3.1.3	Donor Profile Registration
-3.1.4	Blood Search
-3.1.5	Donation Process
-3.1.6	Reporting
-3.2	Non Functional Requirements
-3.2.1	Performance
-3.2.2	Security
-3.2.3	Availability
-3.2.4	Reliability
-3.2.5	Safety Requirements
-
-
-
-
 Chapter 1 Introduction
 
 1.1 Purpose

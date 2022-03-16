@@ -1,14 +1,14 @@
-**Date/Location:**10/04/22,google meet
+## Date/Location:10/04/22, Google Meet
 
+### Information Updates/Reminder
 
-**Updates/Reminder:**the following week we are going to work on Use case Diagram,Use case details and UI draft
+* The following week we are going to work on the SRS.
 
+### Decisions needed
 
-**Decisions needed:** decisions regarding SRS among the project members
+* Decisions regarding SRS among the project members.
                   
-
-
-**General Items:**
-1.Allocate  each member for each chapter regarding the SRS
-2.There are 3 chapters in the SRS regarding the SRS along with the appendix
+### General Items
+* Allocate  each member for each chapter regarding the SRS.
+* There are 3 chapters in the SRS regarding the SRS along with the appendix.
  

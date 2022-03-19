@@ -8,15 +8,11 @@ Patient Registration Page
 ![IMG_20220318_012026](https://user-images.githubusercontent.com/74111379/159057820-e17d79f6-5d5a-44b8-999d-89cae1d60f1d.jpg)
 Patient List Page
 ![IMG_20220318_012137](https://user-images.githubusercontent.com/74111379/159057857-32fb68c9-1671-4c17-90cf-2c904234877a.jpg)
-
 Home Page
 ![homepage](https://user-images.githubusercontent.com/100870417/159110115-dcfa48b9-eb6c-4fd6-a821-8dc3d7146449.jpg)
-
 login Page
 ![login](https://user-images.githubusercontent.com/100870417/159110118-cac152f6-14e1-4f25-8c5a-89c7694190fc.jpg)
-
 information Page
 ![information page](https://user-images.githubusercontent.com/100870417/159110129-2e54509c-b247-4c0c-bbb7-15f70ad7d58a.jpg)
-
 Proceed to Donation page
 ![procees to donation](https://user-images.githubusercontent.com/100870417/159110136-a0bdf57f-55de-49db-a79b-c3ff1407c9a0.jpg)

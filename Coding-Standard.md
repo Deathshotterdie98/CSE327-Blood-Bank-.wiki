@@ -100,7 +100,7 @@ For($i=0; $i<$max;$i++)
 ## Control Structures:
 
 * The structure keyboards such as if, for, for each, while, switch should be followed by a space as should parameter/argument lists and values.
-* Braces should be places on a new line.
+* Brackets should be places on a new line.
 
 For example:
 

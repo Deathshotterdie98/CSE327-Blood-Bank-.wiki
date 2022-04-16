@@ -9,7 +9,7 @@
 ### Decisions Needed
 ================
 * Decision about the programming language that the team will use in the project.
-* Decision about the frameworks (for implementation purposes) that the team will use in the project.
+* Decision about documentation tool.
 
 ### General Items
 =============

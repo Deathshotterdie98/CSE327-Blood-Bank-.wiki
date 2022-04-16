@@ -6,7 +6,7 @@
 
 ### Decisions needed
 
-* Decisions regarding SRS among the project members.
+* Decision about the Coding Standard.
                   
 ### General Items
 * Allocate  each member for each chapter regarding the SRS.

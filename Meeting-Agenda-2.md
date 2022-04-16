@@ -1,4 +1,4 @@
-## Date/Location:10/03/2022, Google Meet
+## Date/Location:16/03/2022, Google Meet
 
 ### Information Updates/Reminder
 

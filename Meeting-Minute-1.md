@@ -9,7 +9,17 @@
 ## Decisions
 * PHP Programming language is selected for the project.
 * SRS Chapters are allocated among the members.
-* 
+
+## Action
+* Research about coding standard.
+* Find a Suitable Documentation Tool.
+
+| Action  | Allocated Team Member  | Deadline |
+| :---: | :---: | :---:|
+| Coding Standard  |  Shamim, Mostofa  | 10/03/2022 |
+| Documentation Tool  |  Shamim, Mostofa, Nafeez  | 10/03/2022 |
+
+
 
 
 

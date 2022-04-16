@@ -1,4 +1,4 @@
-## Date/Location: 10/03/2022, Google Meet
+## Date/Location: 16/03/2022, Google Meet
 
 **Attendees: Shamim Ali Mullick (1731123042), Mohammad Mahabub A Mostafa Badhan (1731082042), Nafeez Fuad Niladri (1831095642)**
 
@@ -16,5 +16,5 @@
 
 | Action  | Allocated Team Member  | Deadline |
 | :---: | :---: | :---:|
-| Use Case Diagram  |  Shamim  | 17/03/2022 |
-| Use Case Details  |  Shamim, Mostofa, Nafeez  | 19/03/2022 |
+| Use Case Diagram  |  Shamim  | 25/03/2022 |
+| Use Case Details  |  Shamim, Mostofa, Nafeez  | 27/03/2022 |

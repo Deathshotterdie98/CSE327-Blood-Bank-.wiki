@@ -28,14 +28,14 @@ we will use 4 spaces and won't use any tab because different computers use diffe
 
 Example:
 
-If($arg==true)
+if($arg==true)
 
 {
 ....//do something here
 
 }
 
-Else($arg===null)
+else($arg===null)
 
 {
 
@@ -95,7 +95,7 @@ $fname (meaning First name)
 
 $lname (meaning Last name)
 
-For($i=0; $i<$max;$i++)
+for($i=0;$i<$max;$i++)
 
 ## Control Structures:
 
@@ -120,7 +120,7 @@ elseif($arg===null)
 
 }
 
-Else
+else
 
 {
 
@@ -132,7 +132,7 @@ Here
 
 
 
-For($i=0;$i<$max;$i++)
+for($i=0;$i<$max;$i++)
 
 {
 

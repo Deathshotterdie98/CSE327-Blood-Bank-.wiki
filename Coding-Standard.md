@@ -91,9 +91,9 @@ Public function GET_DATA($name,$data)
 
 For example:
 
-$first_name
+$fname (meaning First name)
 
-$Last_name
+$lname (meaning Last name)
 
 For($i=0; $i<$max;$i++)
 
@@ -104,7 +104,7 @@ For($i=0; $i<$max;$i++)
 
 For example:
 
-If($arg==true)
+if($arg==true)
 
 {
 
@@ -112,7 +112,7 @@ If($arg==true)
 
 }
 
-Elseif($arg===null)
+elseif($arg===null)
 
 {
 

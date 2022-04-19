@@ -14,3 +14,9 @@ For more https://zoomadmin.com/HowToInstall/UbuntuPackage/phpunit <br>
 4.Go to the test file directory and run the test file by the command : "$ phpunit --verbose test.php" where test denotes the file name. Then you will get the function testing output which defines if the function works correctly or not. 
 
 ## Unit Testing Sample 
+1. Calculator Demo Testing
+![image (1)](https://user-images.githubusercontent.com/74086860/163951504-98ec6fc1-734f-445d-bc77-0e2c56653e50.png)
+
+2. Sign up Test Source Code
+![image (2)](https://user-images.githubusercontent.com/74086860/163951830-578092f6-0d14-4064-9b35-fe5c2838137c.png)
+ 

@@ -30,9 +30,9 @@ PhpDocumentor is an open-source documentation generator written in PHP. It autom
 ![1](https://user-images.githubusercontent.com/74086860/158864240-2f5b5ea5-8f2d-4e01-ab15-385ddd227ceb.png)
 
 ## Final scenario of documentation
-![2](https://user-images.githubusercontent.com/74086860/158864870-d109bc16-4881-46a5-88e9-8409df4a77bd.png)
+
 
 ## Documentation HTML format(Sample output)
 Open docs/api/index.html file from project directory
-![3](https://user-images.githubusercontent.com/74086860/158865073-83c8efa5-e05d-4cf4-82d8-ecdc7d8c70af.png)
+
 

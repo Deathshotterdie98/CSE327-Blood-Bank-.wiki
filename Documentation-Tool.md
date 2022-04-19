@@ -27,9 +27,8 @@ PhpDocumentor is an open-source documentation generator written in PHP. It autom
    find your project documentation by Phpdocumentor tool there.
 
 ## Source code for documentation with comments
-![1](https://user-images.githubusercontent.com/74086860/158864240-2f5b5ea5-8f2d-4e01-ab15-385ddd227ceb.png)
+![Screenshot (127)](https://user-images.githubusercontent.com/74086860/163950502-081dd732-633f-4433-8ee5-894a1068ffcd.png)
 
-## Final scenario of documentation
 
 
 ## Documentation HTML format(Sample output)
